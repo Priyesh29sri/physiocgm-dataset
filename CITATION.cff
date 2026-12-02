@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "PhysioCGM Unified Research Dataset"
+message: "If you use this dataset or preprocessing pipeline, please cite this repository and the original PhysioNet source dataset."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-01"
+license: "CC-BY-4.0"
+keywords:
+  - continuous glucose monitoring
+  - physiological signals
+  - wearable sensors
+  - ECG
+  - Empatica E4
+  - Zephyr BioHarness
+  - machine learning benchmark

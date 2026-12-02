@@ -1,0 +1,17 @@
+# Raw and large intermediate archives (hosted externally on PhysioNet)
+data/
+archives/
+physiocgm_dataset/signals/
+physiocgm_dataset/_checkpoints/
+
+# Large binary/archive formats
+*.zip
+*.pkl
+*.npz
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

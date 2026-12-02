@@ -1,0 +1,36 @@
+{
+  "audit": "7_documentation",
+  "passed": [
+    "Required field present: 'column_name'",
+    "Required field present: 'feature_group'",
+    "Required field present: 'definition'",
+    "Required field present: 'unit'",
+    "Required field present: 'source_device'",
+    "Required field present: 'sampling_frequency'",
+    "Required field present: 'extraction_method'",
+    "Required field present: 'missing_value_convention'",
+    "Required field present: 'predictive_eligibility'",
+    "Required field present: 'leakage_considerations'",
+    "Every CSV column has a feature_dictionary entry",
+    "feature_dictionary column order matches CSV column order exactly",
+    "All columns have a unit specified"
+  ],
+  "failed": [],
+  "warnings": [],
+  "feature_group_counts": {
+    "quality_flag": 18,
+    "metadata": 13,
+    "e4_eda": 12,
+    "zephyr_summary": 10,
+    "zephyr_ecg": 9,
+    "zephyr_respiration": 8,
+    "zephyr_accel": 8,
+    "e4_accel": 8,
+    "e4_bvp": 7,
+    "e4_temp": 7,
+    "target": 4,
+    "temporal": 4,
+    "zephyr_ecg_hrv": 4,
+    "e4_hr": 4
+  }
+}

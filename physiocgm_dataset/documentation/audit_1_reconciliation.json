@@ -1,0 +1,123 @@
+{
+  "audit": "1_reconciliation",
+  "passed": [
+    "c1s01: all pkl files accounted for in CSV",
+    "c1s02: all pkl files accounted for in CSV",
+    "c1s03: all pkl files accounted for in CSV",
+    "c1s04: all pkl files accounted for in CSV",
+    "c1s05: all pkl files accounted for in CSV",
+    "c2s01: all pkl files accounted for in CSV",
+    "c2s02: all pkl files accounted for in CSV",
+    "c2s03: all pkl files accounted for in CSV",
+    "c2s04: all pkl files accounted for in CSV",
+    "c2s05: all pkl files accounted for in CSV",
+    "No global duplicate window_ids",
+    "Row-count reconciliation: 33434 == 33434"
+  ],
+  "failed": [],
+  "warnings": [],
+  "details": {
+    "c1s01": {
+      "pkl_count": 2704,
+      "csv_count": 2704,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 55
+    },
+    "c1s02": {
+      "pkl_count": 3287,
+      "csv_count": 3287,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 66
+    },
+    "c1s03": {
+      "pkl_count": 3385,
+      "csv_count": 3385,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 68
+    },
+    "c1s04": {
+      "pkl_count": 2928,
+      "csv_count": 2928,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 59
+    },
+    "c1s05": {
+      "pkl_count": 3765,
+      "csv_count": 3765,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 76
+    },
+    "c2s01": {
+      "pkl_count": 3498,
+      "csv_count": 3498,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 70
+    },
+    "c2s02": {
+      "pkl_count": 3069,
+      "csv_count": 3069,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 62
+    },
+    "c2s03": {
+      "pkl_count": 3288,
+      "csv_count": 3288,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 66
+    },
+    "c2s04": {
+      "pkl_count": 3798,
+      "csv_count": 3798,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 76
+    },
+    "c2s05": {
+      "pkl_count": 3712,
+      "csv_count": 3712,
+      "duplicate_window_ids": [],
+      "duplicate_timestamps": [],
+      "glucose_mismatches": 0,
+      "wrong_subject_id": 0,
+      "pkl_missing_from_csv": 0,
+      "spot_checked_windows": 75
+    }
+  },
+  "total_pkl": 33434,
+  "total_csv_rows": 33434
+}

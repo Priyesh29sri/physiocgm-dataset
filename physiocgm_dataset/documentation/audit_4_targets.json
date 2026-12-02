@@ -1,0 +1,17 @@
+{
+  "audit": "4_targets",
+  "passed": [
+    "glucose_category: all 33434 rows correct",
+    "glucose_severity: all 33434 rows correct",
+    "is_glucose_clamped_low: all 33434 rows correct",
+    "No NaN values in glucose_mg_dl",
+    "No target-derived columns appear in eligible_feature set",
+    "'glucose_category' correctly excluded from eligible_feature set",
+    "'glucose_severity' correctly excluded from eligible_feature set",
+    "'is_glucose_clamped_low' correctly excluded from eligible_feature set",
+    "No future-looking feature column names detected",
+    "All glucose values in plausible range [40, 600] mg/dL"
+  ],
+  "failed": [],
+  "warnings": []
+}

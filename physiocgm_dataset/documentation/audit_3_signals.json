@@ -1,0 +1,12 @@
+{
+  "audit": "3_signal_archive",
+  "passed": [
+    "All 450 modalities across sampled windows: bit-exact match with source pkl"
+  ],
+  "failed": [],
+  "warnings": [],
+  "details": [],
+  "total_modalities_checked": 450,
+  "failed_modalities": 0,
+  "missing_npz": 0
+}

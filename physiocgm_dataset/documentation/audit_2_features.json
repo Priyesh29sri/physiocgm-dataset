@@ -1,0 +1,11 @@
+{
+  "audit": "2_feature_verification",
+  "passed": [
+    "All 727 feature spot-checks passed within tolerance 0.0001"
+  ],
+  "failed": [],
+  "warnings": [],
+  "discrepancies": [],
+  "total_features_checked": 727,
+  "total_mismatches": 0
+}
